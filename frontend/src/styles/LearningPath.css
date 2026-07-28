@@ -1,0 +1,279 @@
+/* ── Layout ── */
+.lp-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family: "Segoe UI", sans-serif;
+  color: #1e293b;
+}
+
+.lp-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  color: #0f172a;
+}
+
+.lp-subtitle {
+  color: #64748b;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+/* ── Readiness Banner ── */
+.lp-readiness {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.lp-readiness-score {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.lp-readiness-label {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.lp-readiness-summary {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-top: 0.4rem;
+  line-height: 1.5;
+}
+
+/* ── Section Titles ── */
+.lp-section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem;
+  color: #0f172a;
+  border-left: 4px solid #6366f1;
+  padding-left: 0.75rem;
+}
+
+/* ── Skills Grid ── */
+.lp-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.lp-skill-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.lp-skill-card h4 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.lp-skill-card.strong h4 { color: #16a34a; }
+.lp-skill-card.weak h4   { color: #dc2626; }
+.lp-skill-card.improve h4 { color: #d97706; }
+
+.lp-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.lp-tag {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.lp-tag.strong  { background: #dcfce7; color: #15803d; }
+.lp-tag.weak    { background: #fee2e2; color: #b91c1c; }
+.lp-tag.improve { background: #fef3c7; color: #b45309; }
+
+/* ── Weekly Roadmap ── */
+.lp-roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+}
+
+.lp-week-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.lp-week-badge {
+  display: inline-block;
+  background: #ede9fe;
+  color: #6d28d9;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.lp-week-focus {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}
+
+.lp-week-tasks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lp-week-tasks li {
+  font-size: 0.83rem;
+  color: #475569;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.lp-week-tasks li::before {
+  content: "→";
+  color: #6366f1;
+  flex-shrink: 0;
+}
+
+/* ── Daily Goals & Resources ── */
+.lp-list-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+}
+
+.lp-list-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.lp-list-card ul li {
+  font-size: 0.88rem;
+  color: #334155;
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+}
+
+.lp-list-card ul li::before {
+  content: "✦";
+  color: #6366f1;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── Form ── */
+.lp-form-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.lp-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.lp-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.lp-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.lp-form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.lp-form-group input {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.lp-form-group input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.1);
+}
+
+.lp-form-hint {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.lp-submit-btn {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.85rem;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.lp-submit-btn:hover { opacity: 0.9; }
+.lp-submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* ── States ── */
+.lp-loading {
+  text-align: center;
+  padding: 3rem;
+  color: #6366f1;
+  font-size: 1rem;
+}
+
+.lp-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .lp-form-grid { grid-template-columns: 1fr; }
+  .lp-readiness { flex-direction: column; text-align: center; }
+}
